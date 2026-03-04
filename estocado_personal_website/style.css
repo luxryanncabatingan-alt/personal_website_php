@@ -1,0 +1,125 @@
+/* ===== GLOBAL RESET ===== */
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex; /* Required for sidebar layout */
+    background: url('images/bgparty.jpg') fixed center/cover;
+    color: #333;
+}
+
+/* ===== LEFT SIDEBAR ===== */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #16341d; /* Deep Emerald */
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    z-index: 1000;
+    border-right: 5px solid #d4a76c; /* Copper accent */
+}
+
+.logo {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+.nav-links a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 25px 0;
+    font-weight: 600;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+    color: #d4a76c;
+    padding-left: 10px;
+}
+
+/* ===== MAIN CONTENT WRAPPER ===== */
+.main-wrapper {
+    margin-left: 260px; /* Space for the sidebar */
+    width: calc(100% - 260px);
+}
+
+header {
+    height: 350px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/bannerdark.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+header h1 { font-family: 'Merriweather', serif; font-size: 48px; margin: 0; }
+.accent-line { width: 60px; height: 4px; background: #d4a76c; margin: 15px auto; }
+
+.content-container { padding: 50px; max-width: 800px; margin: auto; }
+
+/* CARD STYLES */
+.card {
+    padding: 40px;
+    margin-bottom: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+}
+
+/* SOLID WHITE STYLE (Skills & Contact) */
+.solid-white {
+    background: #ffffff !important;
+    border-left: 10px solid #16341d;
+}
+
+/* CENTERED CIRCULAR IMAGE */
+.img-wrapper { display: flex; justify-content: center; margin-bottom: 25px; }
+.profile-circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #16341d;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h2 { font-family: 'Merriweather', serif; color: #16341d; margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 10px;}
+
+/* SKILLS LIST */
+.skill-entry { margin-bottom: 25px; }
+.skill-header { display: flex; align-items: center; gap: 10px; margin-bottom: 5px; }
+.skill-header strong { font-size: 1.1rem; color: #16341d; }
+.skill-entry p { margin: 0; color: #555; font-size: 0.95rem; }
+.icon { font-size: 1.5rem; }
+
+/* HOBBY PILLS */
+.hobby-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.pill { background: #16341d; color: white; padding: 8px 18px; border-radius: 20px; font-size: 14px; font-weight: 600; }
+
+footer { text-align: center; padding: 40px; background: #16341d; color: white; }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+    .sidebar { width: 100%; height: auto; position: relative; padding: 20px 0; border-right: none; border-bottom: 5px solid #d4a76c; }
+    .main-wrapper { margin-left: 0; width: 100%; }
+    .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .nav-links a { margin: 0; }
+}
